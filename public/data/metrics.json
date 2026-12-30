@@ -1,43 +1,43 @@
 {
   "portfolios": {
     "S&P 500 MultiFactor Sector Rotation Model": {
-      "total_return": 0.087446,
-      "sharpe": 0.6605,
-      "volatility": 0.109295,
+      "total_return": 0.080155,
+      "sharpe": 0.6101,
+      "volatility": 0.1093,
       "max_drawdown": -0.086231,
-      "sortino": 1.2471,
+      "sortino": 1.1513,
       "correlations": {
-        "CSPX.L": 0.8802
+        "CSPX.L": 0.8803
       },
-      "beta": 0.6812,
+      "beta": 0.6819,
       "beta_vs": "CSPX.L",
       "up_capture": 0.6803,
-      "down_capture": 0.6649,
+      "down_capture": 0.6681,
       "capture_vs": "CSPX.L"
     },
     "iShares S&P 500 Equal Weight UCITS ETF": {
-      "total_return": 0.223236,
-      "sharpe": 1.6075,
-      "volatility": 0.102316,
+      "total_return": 0.221862,
+      "sharpe": 1.5961,
+      "volatility": 0.102168,
       "max_drawdown": -0.056841,
-      "sortino": 2.6399,
+      "sortino": 2.6213,
       "correlations": {
         "CSPX.L": 0.6664
       },
-      "beta": 0.4828,
+      "beta": 0.4826,
       "beta_vs": "CSPX.L",
       "up_capture": 0.5275,
-      "down_capture": 0.38,
+      "down_capture": 0.3791,
       "capture_vs": "CSPX.L"
     }
   },
   "benchmarks": {
     "CSPX.L": {
-      "total_return": 0.116688,
-      "sharpe": 0.6862,
-      "volatility": 0.141666,
+      "total_return": 0.110697,
+      "sharpe": 0.6548,
+      "volatility": 0.141536,
       "max_drawdown": -0.117941,
-      "sortino": 1.2343,
+      "sortino": 1.1783,
       "beta": 1.0,
       "up_capture": 1.0,
       "down_capture": 1.0,
