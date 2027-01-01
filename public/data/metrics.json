@@ -1,7 +1,7 @@
 {
   "portfolios": {
     "S&P 500 MultiFactor Sector Rotation Model": {
-      "total_return": 0.073947,
+      "total_return": 0.073946,
       "sharpe": 0.5671,
       "volatility": 0.109259,
       "max_drawdown": -0.086231,
